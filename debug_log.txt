@@ -1,0 +1,43 @@
+[2026-06-26T05:43:35.249Z] [DebugLogger] Debug logging enabled
+  {
+    "logFile": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils\\debug_log.txt",
+    "backupFile": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils\\debug_log.bak"
+  }
+
+[2026-06-26T05:43:35.250Z] [Extension] Extension activating...
+  {
+    "workspacePath": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils",
+    "debugMaxLines": 500
+  }
+
+[2026-06-26T05:43:35.253Z] [SecretService] Initialized successfully
+
+[2026-06-26T05:43:35.255Z] [npmFinder] Starting to find npm executable...
+
+[2026-06-26T05:43:40.323Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
+
+[2026-06-26T05:43:40.323Z] [npmFinder] Executing command: npm config get prefix
+
+[2026-06-26T05:43:41.522Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
+
+[2026-06-26T05:43:41.525Z] [PluginManager] Loading plugins from file
+
+[2026-06-26T05:43:41.526Z] [PluginManager:WARN] Plugin config file not found: C:\Users\DELL\.claude\plugins\installed_plugins.json
+
+[2026-06-26T05:43:41.526Z] [HooksConfigManager] Workspace path set to: c:\Users\DELL\Desktop\react-playlist\textutils
+
+[2026-06-26T05:43:41.527Z] [npmFinder] Starting to find npm executable...
+
+[2026-06-26T05:43:41.533Z] [BackupManager] Workspace storage path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui
+
+[2026-06-26T05:43:41.534Z] [BackupManager] Backup repo path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups\.git
+
+[2026-06-26T05:43:41.577Z] [BackupManager] Backup repository already exists
+
+[2026-06-26T05:43:42.615Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
+
+[2026-06-26T05:43:42.615Z] [npmFinder] Executing command: npm config get prefix
+
+[2026-06-26T05:43:43.345Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
+
+[2026-06-26T05:43:43.345Z] [utils] npm prefix found at: C:\Users\DELL\AppData\Roaming\npm

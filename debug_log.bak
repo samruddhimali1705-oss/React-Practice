@@ -1,0 +1,53 @@
+[2026-06-25T12:01:29.519Z] [DebugLogger] Debug logging enabled
+  {
+    "logFile": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils\\debug_log.txt",
+    "backupFile": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils\\debug_log.bak"
+  }
+
+[2026-06-25T12:01:29.520Z] [Extension] Extension activating...
+  {
+    "workspacePath": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils",
+    "debugMaxLines": 500
+  }
+
+[2026-06-25T12:01:29.524Z] [SecretService] Initialized successfully
+
+[2026-06-25T12:01:29.526Z] [npmFinder] Starting to find npm executable...
+
+[2026-06-25T12:01:35.016Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
+
+[2026-06-25T12:01:35.017Z] [npmFinder] Executing command: npm config get prefix
+
+[2026-06-25T12:01:50.896Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
+
+[2026-06-25T12:01:50.900Z] [PluginManager] Loading plugins from file
+
+[2026-06-25T12:01:50.901Z] [PluginManager:WARN] Plugin config file not found: C:\Users\DELL\.claude\plugins\installed_plugins.json
+
+[2026-06-25T12:01:50.901Z] [HooksConfigManager] Workspace path set to: c:\Users\DELL\Desktop\react-playlist\textutils
+
+[2026-06-25T12:01:50.902Z] [npmFinder] Starting to find npm executable...
+
+[2026-06-25T12:01:50.916Z] [BackupManager] Workspace storage path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui
+
+[2026-06-25T12:01:50.916Z] [BackupManager] Backup repo path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups\.git
+
+[2026-06-25T12:01:50.985Z] [BackupManager] Creating new backup repository...
+
+[2026-06-25T12:01:51.033Z] [BackupManager] Created backups directory: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups
+
+[2026-06-25T12:01:51.035Z] [BackupManager] Created .git directory: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups\.git
+
+[2026-06-25T12:01:51.036Z] [BackupManager] Workspace path: c:\Users\DELL\Desktop\react-playlist\textutils
+
+[2026-06-25T12:01:51.036Z] [BackupManager] Running init command: git --git-dir="c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups\.git" --work-tree="c:\Users\DELL\Desktop\react-playlist\textutils" init
+
+[2026-06-25T12:01:53.085Z] [BackupManager] Initialized backup repository at: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups\.git
+
+[2026-06-25T12:01:55.497Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
+
+[2026-06-25T12:01:55.497Z] [npmFinder] Executing command: npm config get prefix
+
+[2026-06-25T12:01:57.753Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
+
+[2026-06-25T12:01:57.754Z] [utils] npm prefix found at: C:\Users\DELL\AppData\Roaming\npm
