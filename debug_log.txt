@@ -1,43 +1,43 @@
-[2026-06-28T03:27:44.710Z] [DebugLogger] Debug logging enabled
+[2026-07-18T07:59:08.237Z] [DebugLogger] Debug logging enabled
   {
     "logFile": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils\\debug_log.txt",
     "backupFile": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils\\debug_log.bak"
   }
 
-[2026-06-28T03:27:44.711Z] [Extension] Extension activating...
+[2026-07-18T07:59:08.238Z] [Extension] Extension activating...
   {
     "workspacePath": "c:\\Users\\DELL\\Desktop\\react-playlist\\textutils",
     "debugMaxLines": 500
   }
 
-[2026-06-28T03:27:44.712Z] [SecretService] Initialized successfully
+[2026-07-18T07:59:08.243Z] [SecretService] Initialized successfully
 
-[2026-06-28T03:27:44.714Z] [npmFinder] Starting to find npm executable...
+[2026-07-18T07:59:08.247Z] [npmFinder] Starting to find npm executable...
 
-[2026-06-28T03:27:51.533Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
+[2026-07-18T07:59:12.287Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
 
-[2026-06-28T03:27:51.533Z] [npmFinder] Executing command: npm config get prefix
+[2026-07-18T07:59:12.287Z] [npmFinder] Executing command: npm config get prefix
 
-[2026-06-28T03:27:53.008Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
+[2026-07-18T07:59:22.110Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
 
-[2026-06-28T03:27:53.011Z] [PluginManager] Loading plugins from file
+[2026-07-18T07:59:22.113Z] [PluginManager] Loading plugins from file
 
-[2026-06-28T03:27:53.011Z] [PluginManager:WARN] Plugin config file not found: C:\Users\DELL\.claude\plugins\installed_plugins.json
+[2026-07-18T07:59:22.113Z] [PluginManager:WARN] Plugin config file not found: C:\Users\DELL\.claude\plugins\installed_plugins.json
 
-[2026-06-28T03:27:53.012Z] [HooksConfigManager] Workspace path set to: c:\Users\DELL\Desktop\react-playlist\textutils
+[2026-07-18T07:59:22.115Z] [HooksConfigManager] Workspace path set to: c:\Users\DELL\Desktop\react-playlist\textutils
 
-[2026-06-28T03:27:53.013Z] [npmFinder] Starting to find npm executable...
+[2026-07-18T07:59:22.116Z] [npmFinder] Starting to find npm executable...
 
-[2026-06-28T03:27:53.038Z] [BackupManager] Workspace storage path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui
+[2026-07-18T07:59:22.126Z] [BackupManager] Workspace storage path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui
 
-[2026-06-28T03:27:53.040Z] [BackupManager] Backup repo path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups\.git
+[2026-07-18T07:59:22.126Z] [BackupManager] Backup repo path: c:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\38161ead7d7f04c3cee72757ca1357a7\lkbaba.claude-code-chatui\backups\.git
 
-[2026-06-28T03:27:53.137Z] [BackupManager] Backup repository already exists
+[2026-07-18T07:59:22.158Z] [BackupManager] Backup repository already exists
 
-[2026-06-28T03:27:54.600Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
+[2026-07-18T07:59:28.091Z] [npmFinder] Success: Found npm in PATH, version: 11.16.0
 
-[2026-06-28T03:27:54.600Z] [npmFinder] Executing command: npm config get prefix
+[2026-07-18T07:59:28.092Z] [npmFinder] Executing command: npm config get prefix
 
-[2026-06-28T03:27:55.603Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
+[2026-07-18T07:59:31.386Z] [npmFinder] Successfully got npm prefix: C:\Users\DELL\AppData\Roaming\npm
 
-[2026-06-28T03:27:55.603Z] [utils] npm prefix found at: C:\Users\DELL\AppData\Roaming\npm
+[2026-07-18T07:59:31.387Z] [utils] npm prefix found at: C:\Users\DELL\AppData\Roaming\npm
